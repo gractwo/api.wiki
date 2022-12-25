@@ -16,11 +16,11 @@ Response:
 ```ts
 [
   {
-    "name": string,
-    "desc": string,
-    "img": string,
-    "devBadge": bool,
-    "assignedUser": snowflake
+    "Name": string,
+    "Desc": string,
+    "Img": string,
+    "DevBadge": bool,
+    "AssignedUser": snowflake
   }, {...}
 ]
 ```
@@ -30,11 +30,11 @@ Response:
 ```ts
 [
   {
-    "title": string,
-    "description": string,
-    "data": timestamp w/ timezone,
-    "place": string,
-    "link": string
+    "Title": string,
+    "Description": string,
+    "Data": timestamp w/ timezone,
+    "Place": string,
+    "Link": string
   }, {...}
 ]
 ```
@@ -48,6 +48,6 @@ Response:
 Response:
 ```ts
 {
- "splash": string
+ "Splash": string
 }
 ```
