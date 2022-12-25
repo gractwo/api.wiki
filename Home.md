@@ -14,13 +14,15 @@ Path: `gractwo.pl/api/v1/*`
 ### /admincards
 Response:
 ```ts
-{
-  "name": string,
-  "desc": string,
-  "img": string,
-  "devBadge": bool,
-  "assignedUser": snowflake
-}
+[
+  {
+    "name": string,
+    "desc": string,
+    "img": string,
+    "devBadge": bool,
+    "assignedUser": snowflake
+  }, {...}
+]
 ```
 
 ### /images
