@@ -13,7 +13,7 @@ Path: `gractwo.pl/api/v1/*`
 
 ### /admincards
 Response:
-```json
+```ts
 {
   "name": string,
   "desc": string,
@@ -25,7 +25,7 @@ Response:
 
 ### /images
 Response:
-```json
+```ts
 [
   {
     "title": string,
@@ -44,7 +44,7 @@ Response:
 ```
 ### /splash
 Response:
-```json
+```ts
 {
  "splash": string
 }
