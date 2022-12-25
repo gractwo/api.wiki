@@ -1,4 +1,4 @@
-# GRACTWO API WIKI
+# GRACTWO API DOCS
 
 ## V1 Endpoints
 
