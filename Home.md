@@ -33,7 +33,7 @@ Response:
     "data": timestamp w/ timezone,
     "place": string,
     "link": string
-  }
+  }, {...}
 ]
 ```
 
