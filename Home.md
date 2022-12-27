@@ -46,21 +46,6 @@ Response:
 ]
 ```
 
-### /admincards (to be deleted)
-Response:
-```ts
-[
-  {
-    "Id": string;             // ID
-    "Name": string;           // user name
-    "Desc": string;           // user description (short)
-    "Img": string;            // direct url to an image
-    "DevBadge": bool;         // whether user should have a dev badge visible
-    "AssignedUser": string;   // discord snowflake
-  }, {...}
-]
-```
-
 ### /index-images
 Response:
 ```ts
