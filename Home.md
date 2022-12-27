@@ -4,12 +4,22 @@
 
 Path: `gractwo.pl/api/v1/[endpoint]`
 
-|enpoint       |active? |description                                      |
-|---           |---     | ---                                             |
-|/splash       |✅      |returns a random splashtext                      |
-|/admincards   |✅      |returns a list of admincard data                 |
-|/images       |✅      |returns a list of gallery images for gractwo.pl  |
-|/quotes       |❌      |returns a list of quotes                         |
+|enpoint          |active? |description                                      |
+|---              |---     | ---                                             |
+|/splash          |✅      |returns a random splashtext                      |
+|/persons-of-note |❌      |returns a list of data about persons of note     |
+|/admincards      |✅      |returns a list of admincards                     |
+|/index-images    |❌      |returns a list of gallery images for gractwo.pl  |
+|/images          |✅      |returns a list of gallery images for gractwo.pl  |
+|/quotes          |❌      |returns a list of quotes                         |
+
+### recent changes
+- change of endpoint name:
+  - turned /images into /index-images
+    - (reason: clear and explicit naming)
+- endpoint changes:
+  - turned /admincards into /persons-of-note
+    - this includes changes to returned content
 
 ### /splash
 Response:
@@ -20,7 +30,23 @@ Response:
 }
 ```
 
-### /admincards
+### /persons-of-note
+Response:
+```ts
+[
+  {
+    "Id": string;             // ID
+    "Name": string;           // user name
+    "Desc": string;           // user description (short)
+    "Img": string;            // direct url to an image
+    "isAdmin": bool;          // whether user is part of the admin team
+    "DevBadge": bool;         // whether user should have a dev badge visible
+    "AssignedUser": string;   // discord snowflake
+  }, {...}
+]
+```
+
+### /admincards (to be deleted)
 Response:
 ```ts
 [
@@ -35,7 +61,7 @@ Response:
 ]
 ```
 
-### /images
+### /index-images (formerly: /images)
 Response:
 ```ts
 [
