@@ -39,7 +39,7 @@ Response:
     "Name": string;           // user name
     "Desc": string;           // user description (short)
     "Img": string;            // direct url to an image
-    "isAdmin": bool;          // whether user is part of the admin team
+    "IsAdmin": bool;          // whether user is part of the admin team
     "DevBadge": bool;         // whether user should have a dev badge visible
     "AssignedUser": string;   // discord snowflake
   }, {...}
