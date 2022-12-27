@@ -2,25 +2,35 @@
 
 ## V1 Endpoints
 
-Path: `gractwo.pl/api/v1/*`
+Path: `gractwo.pl/api/v1/[endpoint]`
 
-| enpoint | description | active? |
-|  ---  | ---  |  ---  |
-|/admincards|returns a list of admincard data|true|
-|/images|returns a list of gallery images for gractwo.pl|true|
-|/quotes|returns a list of quotes|false|
-|/splash|returns a random splashtext|true|
+|enpoint       |active? |description                                      |
+|---           |---     | ---                                             |
+|/splash       |✅      |returns a random splashtext                      |
+|/admincards   |✅      |returns a list of admincard data                 |
+|/images       |✅      |returns a list of gallery images for gractwo.pl  |
+|/quotes       |❌      |returns a list of quotes                         |
+
+### /splash
+Response:
+```ts
+{
+  "Id": string;               // ID
+  "Splash": string;           // text content (eg: "decymalizacja człowieka")
+}
+```
 
 ### /admincards
 Response:
 ```ts
 [
   {
-    "Name": string,
-    "Desc": string,
-    "Img": string,
-    "DevBadge": bool,
-    "AssignedUser": snowflake
+    "Id": string;             // ID
+    "Name": string;           // user name
+    "Desc": string;           // user description (short)
+    "Img": string;            // direct url to an image
+    "DevBadge": bool;         // whether user should have a dev badge visible
+    "AssignedUser": string;   // discord snowflake
   }, {...}
 ]
 ```
@@ -30,11 +40,12 @@ Response:
 ```ts
 [
   {
-    "Title": string,
-    "Description": string,
-    "Data": timestamp w/ timezone,
-    "Place": string,
-    "Link": string
+    "Id": string;             // ID
+    "Title": string;          // title of a given image
+    "Description": string;    // description of a given image
+    "Date": string;           // datetime w/ timezone (eg: "2022-02-25T10:23:54Z")
+    "Place": string;          // place of photo capture (eg: "Poznań")
+    "Link": string;           // direct url to an image
   }, {...}
 ]
 ```
@@ -42,12 +53,5 @@ Response:
 ### /quotes
 Response:
 ```diff
-- temporarily suspended
-```
-### /splash
-Response:
-```ts
-{
- "Splash": string
-}
+- in development
 ```
