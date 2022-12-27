@@ -8,9 +8,9 @@ Path: `gractwo.pl/api/v1/[endpoint]`
 |---              |---     | ---                                             |
 |/splash          |✅      |returns a random splashtext                      |
 |/persons-of-note |❌      |returns a list of data about persons of note     |
-|/admincards      |✅      |returns a list of admincards                     |
+|/admincards      |✅      |to be deleted                                    |
 |/index-images    |❌      |returns a list of gallery images for gractwo.pl  |
-|/images          |✅      |returns a list of gallery images for gractwo.pl  |
+|/images          |✅      |to be deleted                                    |
 |/quotes          |❌      |returns a list of quotes                         |
 
 ### recent changes
@@ -61,7 +61,7 @@ Response:
 ]
 ```
 
-### /index-images (formerly: /images)
+### /index-images
 Response:
 ```ts
 [
@@ -74,10 +74,4 @@ Response:
     "Link": string;           // direct url to an image
   }, {...}
 ]
-```
-
-### /quotes
-Response:
-```diff
-- in development
 ```
