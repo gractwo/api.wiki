@@ -8,18 +8,8 @@ Path: `gractwo.pl/api/v1/[endpoint]`
 |---              |---     | ---                                             |
 |/splash          |✅      |returns a random splashtext                      |
 |/persons-of-note |❌      |returns a list of data about persons of note     |
-|/admincards      |✅      |to be deleted                                    |
-|/index-images    |❌      |returns a list of gallery images for gractwo.pl  |
-|/images          |✅      |to be deleted                                    |
+|/index-images    |✅      |returns a list of gallery images for gractwo.pl  |
 |/quotes          |❌      |returns a list of quotes                         |
-
-### recent changes
-- change of endpoint name:
-  - turned /images into /index-images
-    - (reason: clear and explicit naming)
-- endpoint changes:
-  - turned /admincards into /persons-of-note
-    - this includes changes to returned content
 
 ### /splash
 Response:
