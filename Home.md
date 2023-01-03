@@ -7,7 +7,7 @@ Path: `gractwo.pl/api/v1/[endpoint]`
 |enpoint          |active? |description                                      |
 |---              |---     | ---                                             |
 |/splash          |✅      |returns a random splashtext                      |
-|/persons-of-note |❌      |returns a list of data about persons of note     |
+|/persons-of-note |✅      |returns a list of data about persons of note     |
 |/index-images    |✅      |returns a list of gallery images for gractwo.pl  |
 |/quotes          |❌      |returns a list of quotes                         |
 
