@@ -10,7 +10,7 @@ Path: `gractwo.pl/api/v1/[endpoint]`
 |/persons-of-note |✅      |returns a list of data about persons of note     |
 |/index-images    |✅      |returns a list of gallery images for gractwo.pl  |
 |/quotes          |❌      |returns a list of quotes                         |
-|/badges/{id}     |✅      |returns a list badges per user                   |
+|/badges/{id}     |✅      |returns a list of badges per user                   |
 
 ### /splash
 Response:
