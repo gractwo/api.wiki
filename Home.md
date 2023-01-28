@@ -10,6 +10,7 @@ Path: `gractwo.pl/api/v1/[endpoint]`
 |/persons-of-note |✅      |returns a list of data about persons of note     |
 |/index-images    |✅      |returns a list of gallery images for gractwo.pl  |
 |/quotes          |❌      |returns a list of quotes                         |
+|/badges/{id}     |✅      |returns a list badges per user                   |
 
 ### /splash
 Response:
@@ -47,6 +48,21 @@ Response:
     "Date": string;           // datetime w/ timezone (eg: "2022-02-25T10:23:54Z")
     "Place": string;          // place of photo capture (eg: "Poznań")
     "Link": string;           // direct url to an image
+  }, {...}
+]
+```
+
+### /badges/{id}
+Response:
+```ts
+[
+  {
+    "Id": string;             // ID
+    "Name": string;           // badge name
+    "Desc": string;           // badge description (short)
+    "Expl": string;           // badge explenation (long)
+    "Img" : string;           // direct url to an image
+    "Date": string;           // datetime w/ timezone (eg: "2022-02-25T10:23:54Z")
   }, {...}
 ]
 ```
